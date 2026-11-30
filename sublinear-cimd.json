@@ -1,0 +1,12 @@
+{
+  "client_id": "https://aaguiarz.github.io/zz-cimd/sublinear-cimd.json",
+  "client_name": "Sublinear (Auth0 Token Vault)",
+  "client_uri": "https://github.com/atko-scratch/agent-gateway-demo",
+  "redirect_uris": [
+    "https://andres-ai.us.auth0.com/login/callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "openid email profile offline_access"
+}
